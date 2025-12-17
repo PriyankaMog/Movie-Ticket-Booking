@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking Successful</title>
+
+<style>
+body{
+  font-family:Arial;
+  background:linear-gradient(to right,#11998e,#38ef7d);
+  color:white;
+}
+.card{
+  width:420px;
+  margin:100px auto;
+  background:rgba(0,0,0,0.8);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+}
+h2{ color:#FFD700; }
+p{ font-size:16px; }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2> Congratulations!</h2>
+  <p>Your booking is <b>successful</b></p>
+
+  <p><b>Movie:</b> <span id="movie"></span></p>
+  <p><b>Seats:</b> <span id="seats"></span></p>
+  <p><b>Show Time:</b> <span id="time"></span></p>
+
+  <p>Enjoy your movie </p>
+</div>
+
+<script>
+const p = new URLSearchParams(window.location.search);
+document.getElementById("movie").innerText = p.get("movie");
+document.getElementById("seats").innerText = p.get("seats");
+document.getElementById("time").innerText = p.get("time");
+</script>
+
+</body>
+</html>

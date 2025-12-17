@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CineBook | Book Tickets</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#141E30,#243B55);
+  color:white;
+}
+.box{
+  width:420px;
+  margin:80px auto;
+  background:rgba(0,0,0,0.85);
+  padding:25px;
+  border-radius:10px;
+}
+h2{ text-align:center; color:#FFD700; }
+label{ display:block; margin-top:15px; }
+select,input{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border-radius:6px;
+  border:none;
+}
+button{
+  margin-top:25px;
+  width:100%;
+  padding:12px;
+  background:#FFD700;
+  border:none;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2> Book Ticket</h2>
+
+  <form action="confirm.html" method="get">
+    <label>Customer Name</label>
+    <input type="text" name="customer" required>
+
+    <label>Movie</label>
+    <select name="movie" id="movieSelect">
+      <option>Chhaava</option>
+      <option>Thamma</option>
+      <option>Zootopia 2</option>
+      <option>Dude</option>
+      <option>Aaryan</option>
+      <option>Mahavatar Narsimha</option>
+      <option>Fighter</option>
+      <option>Leo</option>
+      <option>Captain Miller</option>
+      <option>Hanu-Man</option>
+      <option>Salaar</option>
+      <option>Manjummel Boys</option>
+      <option>Premalu</option>
+      <option>Dune Part Two</option>
+      <option>Deadpool & Wolverine</option>
+      <option>UI</option>
+      <option>Bagheera</option>
+      <option>Bheema</option>
+    </select>
+
+    <label>No. of Tickets</label>
+    <input type="number" name="tickets" min="1" value="1" required>
+
+    <label>Show Time</label>
+    <select name="time">
+      <option>10:00 AM</option>
+      <option>1:30 PM</option>
+      <option>5:00 PM</option>
+      <option>9:00 PM</option>
+    </select>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+</div>
+
+<script>
+const p = new URLSearchParams(window.location.search);
+const m = p.get("movie");
+if(m) document.getElementById("movieSelect").value = m;
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CineBook | Home</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(to right,#0F2027,#203A43,#2C5364);
+  color:white;
+}
+
+/* Navbar */
+.nav{
+  background:rgba(0,0,0,0.85);
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.nav h2{
+  margin:0;
+  color:#FFD700;
+}
+
+.nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  color:#FFD700;
+  font-size:40px;
+}
+
+/* Movies */
+.movies{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  padding:40px;
+}
+
+.card{
+  background:rgba(0,0,0,0.75);
+  border-radius:12px;
+  overflow:hidden;
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.card h3{
+  margin:10px 0 5px;
+}
+
+.price{
+  color:#FFD700;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.card a{
+  display:inline-block;
+  margin-bottom:15px;
+  padding:8px 18px;
+  background:#FFD700;
+  color:black;
+  text-decoration:none;
+  border-radius:6px;
+  font-size:14px;
+}
+
+.card a:hover{
+  background:#ffcc00;
+}
+
+/* Footer */
+footer{
+  background:rgba(0,0,0,0.85);
+  text-align:center;
+  padding:15px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="nav">
+  <h2>CineBook</h2>
+  <div>
+    <a href="home.html">Home</a>
+    <a href="index.html">Book Tickets</a>
+  </div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Now Showing in Theatres</h1>
+  <p>Book tickets for the latest movies instantly</p>
+</div>
+
+<!-- Movies Section -->
+<div class="movies">
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IfyAU2VKhi9idE-H29QfleuY1PmgTbmoKsk9ixU-GtYxSSLL8IUKA2wZ6x6ubTEwg7iQ&s=10" alt="Chhaava">
+    <h3>Chhaava</h3>
+    <div class="price">250</div>
+    <a href="index.html?movie=Chhaava">Book Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkFf2W3G8KQJnjae1aoXHitvnpR1VOV5ufgQ&s" alt="Thamma">
+    <h3>Thamma</h3>
+    <div class="price">220</div>
+    <a href="index.html?movie=Thamma">Book Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.moviesanywhere.com/07e01b28f0e214a81ebc533e0fd64e1a/13860fb6-e0ed-4960-be2e-626cfc00a810.jpg" alt="Zootopia 2">
+    <h3>Zootopia 2</h3>
+    <div class="price">300</div>
+    <a href="index.html?movie=Zootopia 2">Book Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.justwatch.com/poster/330850989/s718/dude-2025.jpg" alt="Dude">
+    <h3>Dude</h3>
+    <div class="price">200</div>
+    <a href="index.html?movie=Dude">Book Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00466169-jcdpvnnbpx-landscape.jpg" alt="Aaryan">
+    <h3>Aaryan</h3>
+    <div class="price">260</div>
+    <a href="index.html?movie=Aaryan">Book Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2F6%2Fgracenote%2F6e068b686e3ba5e72238f05d024e6924.jpg" alt="Mahavatar Narsimha">
+    <h3>Mahavatar Narsimha</h3>
+    <div class="price">280</div>
+    <a href="index.html?movie=Mahavatar Narsimha">Book Now</a>
+  </div>
+
+  <div class="card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP0Erx9N61wxPxICyB4PExmeQLr12R9F6r-A&s" alt="Fighter">
+  <h3>Fighter</h3>
+  <div class="price">250</div>
+  <a href="index.html?movie=Fighter">Book Now</a>
+</div>
+
+
+<div class="card">
+  <img src="https://upload.wikimedia.org/wikipedia/en/7/75/Leo_%282023_Indian_film%29.jpg" alt="Leo">
+  <h3>Leo</h3>
+  <div class="price">300</div>
+  <a href="index.html?movie=Leo">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwtDpjAsM1FgFaOhp4zEwgActFXTKmR3ZA6Q&s" alt="Captain Miller">
+  <h3>Captain Miller</h3>
+  <div class="price">280</div>
+  <a href="index.html?movie=Captain Miller">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/hanu-man-et00311673-1704954533.jpg" alt="Hanu-Man">
+  <h3>Hanu-Man</h3>
+  <div class="price">240</div>
+  <a href="index.html?movie=Hanu-Man">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://images.justwatch.com/poster/310502799/s718/salaar.jpg" alt="Salaar">
+  <h3>Salaar</h3>
+  <div class="price">290</div>
+  <a href="index.html?movie=Salaar">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://img.airtel.tv/unsafe/fit-in/500x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/HOTSTAR_DTH/MOVIE/690de3e191efe3206b8deda5/images/PORTRAIT/1714809022275-v?o=production" alt="Manjummel Boys">
+  <h3>Manjummel Boys</h3>
+  <div class="price">220</div>
+  <a href="index.html?movie=Manjummel Boys">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fa%2Fgracenote%2Fa5e988ebfeecfac7d1d803590a84a3fe.jpg" alt="Premalu">
+  <h3>Premalu</h3>
+  <div class="price">210</div>
+  <a href="index.html?movie=Premalu">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg" alt="Dune Part Two">
+  <h3>Dune: Part Two</h3>
+  <div class="price">320</div>
+  <a href="index.html?movie=Dune Part Two">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://m.media-amazon.com/images/S/pv-target-images/dd6fb66997dd4cb5606b587bb255d2cd2cec20ecbd11852a8f6b07a1358d09a1.jpg" alt="Deadpool & Wolverine">
+  <h3>Deadpool & Wolverine</h3>
+  <div class="price">350</div>
+  <a href="index.html?movie=Deadpool & Wolverine">Book Now</a>
+</div>
+<div class="card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa557SKvyl2ygujjoB9ENA1ReiXwizf2Cbwg&s" alt="UI">
+  <h3>UI</h3>
+  <div class="price">230</div>
+  <a href="index.html?movie=UI">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://img.etimg.com/thumb/width-1200,height-1200,imgsize-71002,resizemode-75,msid-116585187/magazines/panache/bagheera-is-heading-to-ott-when-and-where-you-can-watch-kannada-superhero-flick.jpg" alt="Bagheera">
+  <h3>Bagheera</h3>
+  <div class="price">250</div>
+  <a href="index.html?movie=Bagheera">Book Now</a>
+</div>
+
+<div class="card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_2IT9W6FPryM8UYl3KT3HTex_TR-8QKrBXOaux6cjidjp-VFj97WrnLjNf_mJZ5ljDq4G8A&s=10" alt="Bheema">
+  <h3>Bheema</h3>
+  <div class="price">240</div>
+  <a href="index.html?movie=Bheema">Book Now</a>
+</div>
+
+
+</div>
+
+<!-- Footer -->
+<footer>
+  © 2025 CineBook | Online Movie Ticket Booking
+</footer>
+
+</body>
+</html>
